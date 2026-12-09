@@ -1,6 +1,6 @@
 # Data Analytics & Data Science Portfolio
 
-A collection of projects spanning data infrastructure, business intelligence, customer analytics, predictive modeling and applied AI, with an emphasis on business problem formulation, technical design, and solution validation.
+Hi, I'm Iris Xia. I'm a business-oriented data professional focused on using data analytics and data science to solve real-world business challenges. I'm particularly interested in how data can drive customer growth and improve operational efficiency.
 
 ## 1. Data Infrastructure & Business Intelligence
 
