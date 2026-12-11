@@ -6,7 +6,7 @@ Hi, I'm Iris Xia. I'm a business-oriented data professional focused on using dat
 
 ### [Marketing Data Integration & Reporting Automation](https://github.com/xd11997/marketing-analytics-etl)
 
-**Skills:** ETL · Data Profiling · Data Reconciliation · Data Quality Monitoring · Power BI · DAX
+**Skills:** Multi-source Data Integration · ETL · Data Reconciliation · Data Freshness Monitoring · Power BI · DAX
 
 Built a lightweight reporting infrastructure for a multi-brand promotional campaign, integrating 10,000+ advertising records across heterogeneous data sources, automating daily submission checks, and enabling interactive campaign performance reporting.
 
